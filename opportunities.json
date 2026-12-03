@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-30",
+  "last_run": "2026-12-03",
   "verticalsScanned": [
     "Hotel Ops",
     "F&B",
@@ -9,8 +9,162 @@
   ],
   "opportunities": [
     {
-      "id": 176,
+      "id": 181,
       "rank": 1,
+      "runDate": "2026-12-03",
+      "title": "Recovery Lounge — Red-Light, Compression & Percussion Tech for Resort Spas and Gyms",
+      "vertical": "Spa & Wellness",
+      "supplierRegion": "Shenzhen / Dongguan, Guangdong (consumer-electronics and photobiomodulation OEM cluster)",
+      "margin": "high",
+      "score": 8,
+      "angle": "Luxury resorts increasingly promote recovery and longevity amenities. Most Macau spas still offer only traditional massage and thermal facilities. Guangdong OEMs make commercial-grade red-light panels, pneumatic compression boots and percussion devices at a fraction of Western brand prices (Hyperice, Therabody, Normatec). These devices can be white-labelled into a branded 'recovery bar' for spas, fitness centres and villa suites, and none of them appear in the current pipeline.",
+      "whyYou": "Greenzone Fitness already has wellness and fitness credibility, so it can design the protocols (pre/post-activity recovery sessions) and not just sell hardware. Joao's spa and procurement contacts across Galaxy, Sands, Wynn, MGM and Melco give direct access to decision-makers. The creative/media background supports a premium recovery-menu narrative and collateral.",
+      "entry": "Shortlist 5-6 OEM/ODM suppliers on Alibaba.com and Global Sources, filtering for CE/FCC/RoHS certification and clinical-grade irradiance test reports. Order samples of 2 red-light panels, 1 compression system and 1 percussion unit. Pilot a 4-week recovery lounge at the GEG MICE wellness programme, then pitch spa directors with usage data.",
+      "sources": [
+        {
+          "name": "Alibaba.com",
+          "url": "https://www.alibaba.com"
+        },
+        {
+          "name": "Global Sources",
+          "url": "https://www.globalsources.com"
+        },
+        {
+          "name": "Cosmoprof Asia",
+          "url": "https://www.cosmoprof-asia.com"
+        },
+        {
+          "name": "Canton Fair",
+          "url": "https://www.cantonfair.org.cn"
+        }
+      ],
+      "status": "new",
+      "assignee": "",
+      "notes": "Subscores (first-mover/network/margin/ease/alignment): 7/8/8/7/9. Check Macau Health Bureau rules on device classification and liability insurance before client pilots."
+    },
+    {
+      "id": 182,
+      "rank": 2,
+      "runDate": "2026-12-03",
+      "title": "MICE Pulse — White-Label Smart Ring & HRV Wellness Programming",
+      "vertical": "Retail",
+      "supplierRegion": "Shenzhen, Guangdong (wearables ODM cluster)",
+      "margin": "medium",
+      "score": 7,
+      "angle": "Corporate MICE groups and wellness-minded VIP guests want measurable wellness outcomes (sleep, HRV, readiness). Branded smart rings and biometric check-ins are rare in Macau MICE. Shenzhen ODMs offer white-label rings and bands with custom firmware, app skins and branding at far lower cost than Oura or Whoop. The product can double as a retail gift item and as a data-driven MICE activation.",
+      "whyYou": "The existing GEG relationship via MICE wellness programming gives a ready pilot environment. Greenzone can design the programme (group challenges, sleep reports, closing-session insights), and the creative background supports co-branded collateral and content. Few suppliers combine hardware, content and facilitation.",
+      "entry": "Request samples from 3 Shenzhen smart-ring or wearable ODMs via Global Sources and Alibaba, and check Hong Kong electronics fair exhibitors for white-label options. Confirm a data-hosting setup compliant with Macau's personal data protection law and opt-in consent. Pilot with 30-50 participants at a GEG MICE event.",
+      "sources": [
+        {
+          "name": "Global Sources",
+          "url": "https://www.globalsources.com"
+        },
+        {
+          "name": "Alibaba.com",
+          "url": "https://www.alibaba.com"
+        },
+        {
+          "name": "Canton Fair",
+          "url": "https://www.cantonfair.org.cn"
+        }
+      ],
+      "status": "new",
+      "assignee": "",
+      "notes": "Subscores: 8/7/7/6/9. Key risks are cross-border health data handling, app localisation (Traditional Chinese, English, Portuguese) and battery/shipping certifications."
+    },
+    {
+      "id": 183,
+      "rank": 3,
+      "runDate": "2026-12-03",
+      "title": "Sleep Sanctuary — Circadian Sleep-Tech Layer for Luxury Suites",
+      "vertical": "Hotel Ops",
+      "supplierRegion": "Foshan / Dongguan, Guangdong, plus Zhejiang (bedding, lighting and acoustic device makers)",
+      "margin": "medium",
+      "score": 7,
+      "angle": "Sleep is the most marketed hotel wellness benefit, but most Macau resorts differentiate on bed quality alone. A packaged sleep layer would sit above the existing antimicrobial linen item. It would combine natural-latex or cooling pillow menus, circadian bedside lighting, blackout and acoustic solutions, and sleep-aid devices (sound machines, wake-up light, aroma diffusers). Chinese manufacturers supply the components at accessible price points, and the layer can be sold as a premium 'Sleep Suite' upgrade.",
+      "whyYou": "Joao's hotel-ops procurement relationships give direct access to room-division and wellness teams. Greenzone's wellness brand adds credibility, and the creative team can produce guest-facing sleep content and in-room collateral. Suites for VIP guests are a natural pilot setting.",
+      "entry": "Source components at Interzum Guangzhou and Hotelex Shanghai. Build a 'Sleep Suite' sample kit from 3-4 vetted suppliers and propose a 10-room pilot with a resort contact, measuring guest satisfaction and upgrade uptake.",
+      "sources": [
+        {
+          "name": "Interzum Guangzhou",
+          "url": "https://www.interzum-guangzhou.com"
+        },
+        {
+          "name": "Hotelex Shanghai",
+          "url": "https://www.hotelex.cn"
+        },
+        {
+          "name": "1688.com",
+          "url": "https://www.1688.com"
+        }
+      ],
+      "status": "new",
+      "assignee": "",
+      "notes": "Subscores: 6/8/7/6/9. Hotel brand standards and fire-safety/electrical approvals may slow adoption, so start with portable devices before any fixed installations."
+    },
+    {
+      "id": 184,
+      "rank": 4,
+      "runDate": "2026-12-03",
+      "title": "Ningxia by the Glass — Portuguese-Curated Chinese Fine Wine Programme",
+      "vertical": "F&B",
+      "supplierRegion": "Ningxia (Helan Mountain East) and Shandong wine regions",
+      "margin": "medium",
+      "score": 7,
+      "angle": "Macau's luxury F&B scene is dominated by French, Italian and Portuguese wines. Chinese fine wine, especially from Ningxia's Helan Mountain East, has won international awards but has little presence on resort wine lists. Macau has no wine import duty, which helps pricing. Resorts are also looking for locally relevant 'Greater China' storytelling that offers a differentiated alternative to standard imports.",
+      "whyYou": "Joao's Portuguese heritage and Macau F&B network give a credible curator voice, positioning the range as a Portuguese-eye selection of Chinese wine. Direct access to F&B directors and sommeliers allows tasting-led sales. The creative background supports a strong regional narrative and menu content.",
+      "entry": "Meet Ningxia and Shandong producers (for example Silver Heights, Kanaan or Chandon China) at ProWine China and FHC China. Request tasting samples and export pricing, then run a curated tasting for 2-3 resort F&B teams. Start with a 6-8 label mixed-pallet pilot via a licensed Macau importer.",
+      "sources": [
+        {
+          "name": "ProWine China",
+          "url": "https://www.prowinechina.com"
+        },
+        {
+          "name": "FHC China",
+          "url": "https://www.fhcchina.com"
+        },
+        {
+          "name": "CIIE",
+          "url": "https://www.ciie.org"
+        }
+      ],
+      "status": "new",
+      "assignee": "",
+      "notes": "Subscores: 7/9/6/7/6. Verify producer availability and export licences directly. Partner with a licensed Macau importer for compliance and logistics."
+    },
+    {
+      "id": 185,
+      "rank": 5,
+      "runDate": "2026-12-03",
+      "title": "Closed-Loop Kitchens — On-Site Food Waste Digesters for Resort F&B",
+      "vertical": "Sustainability",
+      "supplierRegion": "Guangdong and Jiangsu (environmental equipment manufacturers)",
+      "margin": "medium",
+      "score": 7,
+      "angle": "Large resort kitchens generate substantial daily food waste, and resorts face growing ESG reporting expectations. Chinese manufacturers sell on-site dehydrators, aerobic digesters and composters that reduce volume and cost far below Western equivalents. Packaging the equipment with waste-diversion reporting would give resorts measurable ESG data, and sits alongside but separate from the existing biodegradable amenity and carbon-credit items.",
+      "whyYou": "Joao's access to sustainability and procurement contacts at the IRs allows direct conversations with both ESG and F&B/engineering teams. Greenzone can create the ESG story and reporting collateral, and compost output could feed resort landscaping or wellness garden programmes.",
+      "entry": "Request quotes and reference installations from 3-4 Chinese equipment makers via Alibaba.com and the Canton Fair environmental sections. Propose a single-kitchen pilot (staff canteen or one outlet) at a resort contact, with a 90-day diversion report.",
+      "sources": [
+        {
+          "name": "Alibaba.com",
+          "url": "https://www.alibaba.com"
+        },
+        {
+          "name": "Canton Fair",
+          "url": "https://www.cantonfair.org.cn"
+        },
+        {
+          "name": "1688.com",
+          "url": "https://www.1688.com"
+        }
+      ],
+      "status": "new",
+      "assignee": "",
+      "notes": "Subscores: 7/8/6/5/9. Higher capital cost, plus space, utilities and odour requirements. Check Macau environmental regulations and maintenance support before pitching."
+    },
+    {
+      "id": 176,
+      "rank": 6,
       "runDate": "2026-11-30",
       "title": "Circadian Sleep Tech Suite — Smart In-Room Sleep Optimization",
       "vertical": "Hotel Ops",
@@ -40,7 +194,7 @@
     },
     {
       "id": 177,
-      "rank": 2,
+      "rank": 7,
       "runDate": "2026-11-30",
       "title": "Gongfu Tea Ceremony Minibar — Automated Premium Tea Ritual",
       "vertical": "F&B",
@@ -70,7 +224,7 @@
     },
     {
       "id": 178,
-      "rank": 3,
+      "rank": 8,
       "runDate": "2026-11-30",
       "title": "AI Beverage Robotics — Cocktail & Juice Automation for Pool Bars",
       "vertical": "F&B",
@@ -100,7 +254,7 @@
     },
     {
       "id": 179,
-      "rank": 4,
+      "rank": 9,
       "runDate": "2026-11-30",
       "title": "NAD+ Longevity Supplement Retail — Cellular Anti-Aging for Spa Boutiques",
       "vertical": "Retail",
@@ -130,7 +284,7 @@
     },
     {
       "id": 180,
-      "rank": 5,
+      "rank": 10,
       "runDate": "2026-11-30",
       "title": "Immersive Projection Wellness Pods — Mindfulness Spaces for MICE Breaks",
       "vertical": "Entertainment/MICE",
@@ -160,7 +314,7 @@
     },
     {
       "id": 171,
-      "rank": 6,
+      "rank": 11,
       "runDate": "2026-11-26",
       "title": "Deep Sleep Tech Amenity Programme — In-Room Circadian Wellness",
       "vertical": "Hotel Ops",
@@ -197,7 +351,7 @@
     },
     {
       "id": 172,
-      "rank": 7,
+      "rank": 12,
       "runDate": "2026-11-26",
       "title": "Artisan Pu'er & Oolong Tea Boutiques — In-Lobby Premium Retail",
       "vertical": "Retail",
@@ -234,7 +388,7 @@
     },
     {
       "id": 173,
-      "rank": 8,
+      "rank": 13,
       "runDate": "2026-11-26",
       "title": "Black Soldier Fly Protein F&B Ingredient — Regenerative Kitchen Programme",
       "vertical": "F&B",
@@ -271,7 +425,7 @@
     },
     {
       "id": 174,
-      "rank": 9,
+      "rank": 14,
       "runDate": "2026-11-26",
       "title": "AI Posture & Recovery Pods — In-House Employee Wellness Hubs",
       "vertical": "Spa & Wellness",
@@ -308,7 +462,7 @@
     },
     {
       "id": 175,
-      "rank": 10,
+      "rank": 15,
       "runDate": "2026-11-26",
       "title": "Immersive Projection Dining Experiences — MICE Event Differentiator",
       "vertical": "Entertainment/MICE",
@@ -345,7 +499,7 @@
     },
     {
       "id": 166,
-      "rank": 11,
+      "rank": 16,
       "runDate": "2026-11-23",
       "title": "AI Sleep Optimization Suites — In-Room Circadian Wellness Systems",
       "vertical": "Hotel Ops",
@@ -375,7 +529,7 @@
     },
     {
       "id": 167,
-      "rank": 12,
+      "rank": 17,
       "runDate": "2026-11-23",
       "title": "Neo-Scholar Tea Ceremony Kits — Interactive Gongfu Tea Experiences",
       "vertical": "F&B",
@@ -405,7 +559,7 @@
     },
     {
       "id": 168,
-      "rank": 13,
+      "rank": 18,
       "runDate": "2026-11-23",
       "title": "Intangible Heritage Aromatherapy — Temple & Dynasty Scent Collections",
       "vertical": "Spa & Wellness",
@@ -435,7 +589,7 @@
     },
     {
       "id": 169,
-      "rank": 14,
+      "rank": 19,
       "runDate": "2026-11-23",
       "title": "Smart Noodle & Dim Sum Vending — 24/7 Fresh Handmade Automation",
       "vertical": "F&B",
@@ -465,7 +619,7 @@
     },
     {
       "id": 170,
-      "rank": 15,
+      "rank": 20,
       "runDate": "2026-11-23",
       "title": "Luxury Regenerative Packaging — Plantable Seed Paper & Mushroom Leather Boxes",
       "vertical": "Sustainability",
@@ -495,7 +649,7 @@
     },
     {
       "id": 161,
-      "rank": 16,
+      "rank": 21,
       "runDate": "2026-11-19",
       "title": "Yunnan Wild Mushroom Gastronomy Programme — Farm-to-Table Premium Fungi",
       "vertical": "F&B",
@@ -528,7 +682,7 @@
     },
     {
       "id": 162,
-      "rank": 17,
+      "rank": 22,
       "runDate": "2026-11-19",
       "title": "AI-Powered Sleep Cabin Pods — In-Room Circadian Optimization",
       "vertical": "Hotel Ops",
@@ -561,7 +715,7 @@
     },
     {
       "id": 163,
-      "rank": 18,
+      "rank": 23,
       "runDate": "2026-11-19",
       "title": "Guizhou Miao Herbal Bathing Ritual — Ethnic Wellness Experience",
       "vertical": "Spa & Wellness",
@@ -594,7 +748,7 @@
     },
     {
       "id": 164,
-      "rank": 19,
+      "rank": 24,
       "runDate": "2026-11-19",
       "title": "Jingdezhen Artisan Teaware Retail — Limited-Edition Porcelain Collectibles",
       "vertical": "Retail",
@@ -627,7 +781,7 @@
     },
     {
       "id": 165,
-      "rank": 20,
+      "rank": 25,
       "runDate": "2026-11-19",
       "title": "Algae-Based Carbon Capture Installations — Living Art Sustainability",
       "vertical": "Sustainability",
@@ -660,7 +814,7 @@
     },
     {
       "id": 156,
-      "rank": 21,
+      "rank": 26,
       "runDate": "2026-11-16",
       "title": "AI Sleep Optimization Systems — In-Room Circadian Wellness",
       "vertical": "Hotel Ops",
@@ -690,7 +844,7 @@
     },
     {
       "id": 157,
-      "rank": 22,
+      "rank": 27,
       "runDate": "2026-11-16",
       "title": "Ceremonial Pu'er Tea Service Kits — Luxury F&B Theatre",
       "vertical": "F&B",
@@ -720,7 +874,7 @@
     },
     {
       "id": 158,
-      "rank": 23,
+      "rank": 28,
       "runDate": "2026-11-16",
       "title": "Scent-Triggered Nostalgia Diffusers — Macau Heritage Retail",
       "vertical": "Retail",
@@ -750,7 +904,7 @@
     },
     {
       "id": 159,
-      "rank": 24,
+      "rank": 29,
       "runDate": "2026-11-16",
       "title": "Functional Mushroom Coffee Pods — In-Room Premium Beverage",
       "vertical": "F&B",
@@ -780,7 +934,7 @@
     },
     {
       "id": 160,
-      "rank": 25,
+      "rank": 30,
       "runDate": "2026-11-16",
       "title": "Haptic Vibration Massage Loungers — MICE Wellness Zones",
       "vertical": "Entertainment/MICE",
@@ -810,7 +964,7 @@
     },
     {
       "id": 151,
-      "rank": 26,
+      "rank": 31,
       "runDate": "2026-11-12",
       "title": "Precision Sleep Tech Suite — In-Room Circadian Optimization",
       "vertical": "Hotel Ops",
@@ -836,7 +990,7 @@
     },
     {
       "id": 152,
-      "rank": 27,
+      "rank": 32,
       "runDate": "2026-11-12",
       "title": "Functional Mushroom Cocktail Ingredients — Premium Mixology Bioactives",
       "vertical": "F&B",
@@ -862,7 +1016,7 @@
     },
     {
       "id": 153,
-      "rank": 28,
+      "rank": 33,
       "runDate": "2026-11-12",
       "title": "Greywater Recycling Micro-Systems — Per-Villa Water Circularity",
       "vertical": "Sustainability",
@@ -888,7 +1042,7 @@
     },
     {
       "id": 154,
-      "rank": 29,
+      "rank": 34,
       "runDate": "2026-11-12",
       "title": "Edible Flower Microgreens Program — Live Garnish Cultivation Kits",
       "vertical": "F&B",
@@ -914,7 +1068,7 @@
     },
     {
       "id": 155,
-      "rank": 30,
+      "rank": 35,
       "runDate": "2026-11-12",
       "title": "Quantum Resonance Wellness Scanners — Spa Biometric Personalization",
       "vertical": "Spa & Wellness",
@@ -940,7 +1094,7 @@
     },
     {
       "id": 146,
-      "rank": 31,
+      "rank": 36,
       "runDate": "2026-11-09",
       "title": "AI Sleep Optimization In-Room Systems — Circadian Luxury Tech",
       "vertical": "Hotel Ops",
@@ -970,7 +1124,7 @@
     },
     {
       "id": 147,
-      "rank": 32,
+      "rank": 37,
       "runDate": "2026-11-09",
       "title": "Functional Mushroom Coffee & Nootropic Beverage Bar — Brainhacking F&B",
       "vertical": "F&B",
@@ -1000,7 +1154,7 @@
     },
     {
       "id": 148,
-      "rank": 33,
+      "rank": 38,
       "runDate": "2026-11-09",
       "title": "Closed-Loop Uniform & Linen Recycling Partnership — Textile Circularity",
       "vertical": "Sustainability",
@@ -1030,7 +1184,7 @@
     },
     {
       "id": 149,
-      "rank": 34,
+      "rank": 39,
       "runDate": "2026-11-09",
       "title": "Hydroponic Microgreen Vertical Farm In-House Supply — Zero-Mile F&B",
       "vertical": "F&B",
@@ -1060,7 +1214,7 @@
     },
     {
       "id": 150,
-      "rank": 35,
+      "rank": 40,
       "runDate": "2026-11-09",
       "title": "Personalized Fragrance Mood-Mapping Retail Experience — Scent Wellness Tech",
       "vertical": "Retail",
@@ -1090,7 +1244,7 @@
     },
     {
       "id": 141,
-      "rank": 36,
+      "rank": 41,
       "runDate": "2026-11-05",
       "title": "Quantum Dot Sleep Tech Lighting — Circadian Room Systems",
       "vertical": "Hotel Ops",
@@ -1116,7 +1270,7 @@
     },
     {
       "id": 142,
-      "rank": 37,
+      "rank": 42,
       "runDate": "2026-11-05",
       "title": "Yunnan Arabica Cold Brew Kegs — Hyper-Local Coffee Programme",
       "vertical": "F&B",
@@ -1142,7 +1296,7 @@
     },
     {
       "id": 143,
-      "rank": 38,
+      "rank": 43,
       "runDate": "2026-11-05",
       "title": "Probiotic Room Mist Sanitizers — Microbiome-Safe Housekeeping",
       "vertical": "Sustainability",
@@ -1168,7 +1322,7 @@
     },
     {
       "id": 144,
-      "rank": 39,
+      "rank": 44,
       "runDate": "2026-11-05",
       "title": "Tibetan Sound Bowl Meditation Kits — In-Room Wellness Ritual",
       "vertical": "Spa & Wellness",
@@ -1194,7 +1348,7 @@
     },
     {
       "id": 145,
-      "rank": 40,
+      "rank": 45,
       "runDate": "2026-11-05",
       "title": "Jingdezhen Ceramic Water Bottles — Sustainable Luxury Retail",
       "vertical": "Retail",
@@ -1220,7 +1374,7 @@
     },
     {
       "id": 136,
-      "rank": 41,
+      "rank": 46,
       "runDate": "2026-11-05",
       "title": "AI Tea Sommelier Stations — Interactive F&B Theatre",
       "vertical": "F&B",
@@ -1250,7 +1404,7 @@
     },
     {
       "id": 137,
-      "rank": 42,
+      "rank": 47,
       "runDate": "2026-11-05",
       "title": "Graphene Sleep Pods — In-Room Wellness Upgrade",
       "vertical": "Spa & Wellness",
@@ -1280,7 +1434,7 @@
     },
     {
       "id": 138,
-      "rank": 43,
+      "rank": 48,
       "runDate": "2026-11-05",
       "title": "Intangible Heritage Craft Workshops — Retail Experience",
       "vertical": "Retail",
@@ -1310,7 +1464,7 @@
     },
     {
       "id": 139,
-      "rank": 44,
+      "rank": 49,
       "runDate": "2026-11-05",
       "title": "Esports Recovery Lounges — Entertainment Wellness Hybrid",
       "vertical": "Entertainment/MICE",
@@ -1340,7 +1494,7 @@
     },
     {
       "id": 140,
-      "rank": 45,
+      "rank": 50,
       "runDate": "2026-11-05",
       "title": "Mycelium Packaging Circularity Programme — Sustainability Operations",
       "vertical": "Sustainability",
@@ -1370,7 +1524,7 @@
     },
     {
       "id": 131,
-      "rank": 46,
+      "rank": 51,
       "runDate": "2026-11-05",
       "title": "Ningxia Goji & Cordyceps Sleep Supplements — In-Room Wellness Dispensary",
       "vertical": "Hotel Ops",
@@ -1400,7 +1554,7 @@
     },
     {
       "id": 132,
-      "rank": 47,
+      "rank": 52,
       "runDate": "2026-11-05",
       "title": "Yunnan Wild Mushroom Experiential Foraging Kits — F&B Tableside Theater",
       "vertical": "F&B",
@@ -1430,7 +1584,7 @@
     },
     {
       "id": 133,
-      "rank": 48,
+      "rank": 53,
       "runDate": "2026-11-05",
       "title": "Jingdezhen Ceramic Aromatherapy Diffusers — Smart Scent Guest Personalization",
       "vertical": "Spa & Wellness",
@@ -1460,7 +1614,7 @@
     },
     {
       "id": 134,
-      "rank": 49,
+      "rank": 54,
       "runDate": "2026-11-05",
       "title": "Guizhou Miao Indigo Dye Sustainable Uniform Programme — Staff Wellbeing x Heritage",
       "vertical": "Sustainability",
@@ -1490,7 +1644,7 @@
     },
     {
       "id": 135,
-      "rank": 50,
+      "rank": 55,
       "runDate": "2026-11-05",
       "title": "Sichuan Ya'an Panda Tea VIP Gifting & MICE Ritual — Luxury Retail x Entertainment",
       "vertical": "Retail",
@@ -1520,7 +1674,7 @@
     },
     {
       "id": 126,
-      "rank": 51,
+      "rank": 56,
       "runDate": "2026-06-22",
       "title": "Yunnan Wild Mushroom & Matsutake Programme — Farm-to-Table Luxury Ingredient",
       "vertical": "F&B",
@@ -1546,7 +1700,7 @@
     },
     {
       "id": 127,
-      "rank": 52,
+      "rank": 57,
       "runDate": "2026-06-22",
       "title": "Sleep Optimization Room Retrofits — Circadian Lighting & Air Systems",
       "vertical": "Hotel Ops",
@@ -1572,7 +1726,7 @@
     },
     {
       "id": 128,
-      "rank": 53,
+      "rank": 58,
       "runDate": "2026-06-22",
       "title": "Fermented Tea Beauty Line — Pu'er & Dark Tea Skincare",
       "vertical": "Spa & Wellness",
@@ -1598,7 +1752,7 @@
     },
     {
       "id": 129,
-      "rank": 54,
+      "rank": 59,
       "runDate": "2026-06-22",
       "title": "Edible Flower & Microgreen Vertical Farms — In-House Culinary Gardens",
       "vertical": "Sustainability",
@@ -1624,7 +1778,7 @@
     },
     {
       "id": 130,
-      "rank": 55,
+      "rank": 60,
       "runDate": "2026-06-22",
       "title": "Guochao Designer Room Accessories — Neo-Chinese Aesthetic Retail",
       "vertical": "Retail",
@@ -1650,7 +1804,7 @@
     },
     {
       "id": 121,
-      "rank": 56,
+      "rank": 61,
       "runDate": "2026-06-22",
       "title": "Edible Bird's Nest Wellness Shots — Premium RTD Format",
       "vertical": "F&B",
@@ -1676,7 +1830,7 @@
     },
     {
       "id": 122,
-      "rank": 57,
+      "rank": 62,
       "runDate": "2026-06-22",
       "title": "Graphene-Enhanced Sleep Textiles — Pillowcases & Eye Masks",
       "vertical": "Hotel Ops",
@@ -1702,7 +1856,7 @@
     },
     {
       "id": 123,
-      "rank": 58,
+      "rank": 63,
       "runDate": "2026-06-22",
       "title": "Pu'er Tea Meditation Pods — Scent Diffusion Systems",
       "vertical": "Spa & Wellness",
@@ -1728,7 +1882,7 @@
     },
     {
       "id": 124,
-      "rank": 59,
+      "rank": 64,
       "runDate": "2026-06-22",
       "title": "Jingdezhen Porcelain Wellness Rituals — Tea Ceremony Retail Kits",
       "vertical": "Retail",
@@ -1754,7 +1908,7 @@
     },
     {
       "id": 125,
-      "rank": 60,
+      "rank": 65,
       "runDate": "2026-06-22",
       "title": "Enzymatic Waste Digesters — F&B Circular Economy Tech",
       "vertical": "Sustainability",
@@ -1780,7 +1934,7 @@
     },
     {
       "id": 116,
-      "rank": 61,
+      "rank": 66,
       "runDate": "2026-06-22",
       "title": "Circadian Sleep Tech Amenity Kits — In-Room Wellness",
       "vertical": "Hotel Ops",
@@ -1810,7 +1964,7 @@
     },
     {
       "id": 117,
-      "rank": 62,
+      "rank": 67,
       "runDate": "2026-06-22",
       "title": "Black Garlic Wellness Elixirs — Premium F&B",
       "vertical": "F&B",
@@ -1840,7 +1994,7 @@
     },
     {
       "id": 118,
-      "rank": 63,
+      "rank": 68,
       "runDate": "2026-06-22",
       "title": "Air Quality Monitoring & Scent Branding System — Guest Experience Tech",
       "vertical": "Hotel Ops",
@@ -1870,7 +2024,7 @@
     },
     {
       "id": 119,
-      "rank": 64,
+      "rank": 69,
       "runDate": "2026-06-22",
       "title": "Medicinal Mushroom Coffee & Tea Bars — Spa Pre/Post Ritual",
       "vertical": "Spa & Wellness",
@@ -1900,7 +2054,7 @@
     },
     {
       "id": 120,
-      "rank": 65,
+      "rank": 70,
       "runDate": "2026-06-22",
       "title": "Smart Silence Pods — MICE Wellness Zones",
       "vertical": "Entertainment/MICE",
@@ -1930,7 +2084,7 @@
     },
     {
       "id": 111,
-      "rank": 66,
+      "rank": 71,
       "runDate": "2026-05-28",
       "title": "Yunnan Wild Mushroom Functional Broths — Zero-Waste F&B Enhancement",
       "vertical": "F&B",
@@ -1960,7 +2114,7 @@
     },
     {
       "id": 112,
-      "rank": 67,
+      "rank": 72,
       "runDate": "2026-05-28",
       "title": "Circadian Rhythm Lighting Systems — Guest Room Sleep Tech",
       "vertical": "Hotel Ops",
@@ -1990,7 +2144,7 @@
     },
     {
       "id": 113,
-      "rank": 68,
+      "rank": 73,
       "runDate": "2026-05-28",
       "title": "Guizhou Silver Jewelry Artisan Retail — Cultural Provenance Line",
       "vertical": "Retail",
@@ -2020,7 +2174,7 @@
     },
     {
       "id": 114,
-      "rank": 69,
+      "rank": 74,
       "runDate": "2026-05-28",
       "title": "Fermented Tea Kombucha Spa Treatment — Yunnan Probiotic Skincare",
       "vertical": "Spa & Wellness",
@@ -2050,7 +2204,7 @@
     },
     {
       "id": 115,
-      "rank": 70,
+      "rank": 75,
       "runDate": "2026-05-28",
       "title": "Seaweed-Based Food Packaging — Zero-Plastic F&B Operations",
       "vertical": "Sustainability",
@@ -2080,7 +2234,7 @@
     },
     {
       "id": 106,
-      "rank": 71,
+      "rank": 76,
       "runDate": "2026-05-21",
       "title": "Yunnan Snow Tea Luxury Sleep Programme — In-Room Wellness Ritual",
       "vertical": "Hotel Ops",
@@ -2106,7 +2260,7 @@
     },
     {
       "id": 107,
-      "rank": 72,
+      "rank": 77,
       "runDate": "2026-05-21",
       "title": "Jingdezhen Ceramic Wine Decanter Suites — F&B Premiumization",
       "vertical": "F&B",
@@ -2132,7 +2286,7 @@
     },
     {
       "id": 108,
-      "rank": 73,
+      "rank": 78,
       "runDate": "2026-05-21",
       "title": "Guizhou Miao Silver Massage Tools — Spa Ritual Differentiation",
       "vertical": "Spa & Wellness",
@@ -2158,7 +2312,7 @@
     },
     {
       "id": 109,
-      "rank": 74,
+      "rank": 79,
       "runDate": "2026-05-21",
       "title": "Ningxia Goji Energy Gel Sachets — MICE & Gaming Floor Refresh",
       "vertical": "Entertainment/MICE",
@@ -2184,7 +2338,7 @@
     },
     {
       "id": 110,
-      "rank": 75,
+      "rank": 80,
       "runDate": "2026-05-21",
       "title": "Fujian Bamboo Charcoal Air Purifier Modules — Sustainability & Wellness Ops",
       "vertical": "Sustainability",
@@ -2210,7 +2364,7 @@
     },
     {
       "id": 101,
-      "rank": 76,
+      "rank": 81,
       "runDate": "2026-05-18",
       "title": "Smart Sleep Scent Diffusion Systems — In-Room Circadian Wellness",
       "vertical": "Hotel Ops",
@@ -2236,7 +2390,7 @@
     },
     {
       "id": 102,
-      "rank": 77,
+      "rank": 82,
       "runDate": "2026-05-18",
       "title": "Live Tea Ceremony Performance Kits — Theatrical F&B Experience",
       "vertical": "F&B",
@@ -2262,7 +2416,7 @@
     },
     {
       "id": 103,
-      "rank": 78,
+      "rank": 83,
       "runDate": "2026-05-18",
       "title": "Cryotherapy Recovery Pods — Express Spa for Gaming Floors",
       "vertical": "Spa & Wellness",
@@ -2288,7 +2442,7 @@
     },
     {
       "id": 104,
-      "rank": 79,
+      "rank": 84,
       "runDate": "2026-05-18",
       "title": "Artisan Pu-erh Tea Cakes — Luxury Retail Consumables",
       "vertical": "Retail",
@@ -2314,7 +2468,7 @@
     },
     {
       "id": 105,
-      "rank": 80,
+      "rank": 85,
       "runDate": "2026-05-18",
       "title": "VR Tai Chi Studios — Entertainment Wellness Hybrid",
       "vertical": "Entertainment/MICE",
@@ -2340,7 +2494,7 @@
     },
     {
       "id": 96,
-      "rank": 81,
+      "rank": 86,
       "runDate": "2026-05-14",
       "title": "Smart Sleep Wellness Pods — In-Room Recovery Experience",
       "vertical": "Hotel Ops",
@@ -2370,7 +2524,7 @@
     },
     {
       "id": 97,
-      "rank": 82,
+      "rank": 87,
       "runDate": "2026-05-14",
       "title": "Gongfu Tea Ceremony Kits — Premium F&B Ritual Experience",
       "vertical": "F&B",
@@ -2400,7 +2554,7 @@
     },
     {
       "id": 98,
-      "rank": 83,
+      "rank": 88,
       "runDate": "2026-05-14",
       "title": "AI Guest Preference Engine — Personalized Wellness Concierge",
       "vertical": "Hotel Ops",
@@ -2430,7 +2584,7 @@
     },
     {
       "id": 99,
-      "rank": 84,
+      "rank": 89,
       "runDate": "2026-05-14",
       "title": "Bamboo Fiber Luxury Packaging — Sustainable Gift & Retail System",
       "vertical": "Sustainability",
@@ -2460,7 +2614,7 @@
     },
     {
       "id": 100,
-      "rank": 85,
+      "rank": 90,
       "runDate": "2026-05-14",
       "title": "Holographic Traditional Opera Projection — MICE/Entertainment Tech",
       "vertical": "Entertainment/MICE",
@@ -2490,7 +2644,7 @@
     },
     {
       "id": 91,
-      "rank": 86,
+      "rank": 91,
       "runDate": "2026-05-13",
       "title": "Yunnan Rare Mushroom Gourmet Line — Fresh & Dried Premium Fungi",
       "vertical": "F&B",
@@ -2507,7 +2661,7 @@
     },
     {
       "id": 92,
-      "rank": 87,
+      "rank": 92,
       "runDate": "2026-05-13",
       "title": "Sleep Tech Aromatherapy System — AI-Adjusted Scent Diffusion",
       "vertical": "Hotel Ops",
@@ -2524,7 +2678,7 @@
     },
     {
       "id": 93,
-      "rank": 88,
+      "rank": 93,
       "runDate": "2026-05-13",
       "title": "Guizhou Silver Needle Tea Ceremony — Immersive Tea Ritual Experience",
       "vertical": "Entertainment/MICE",
@@ -2541,7 +2695,7 @@
     },
     {
       "id": 94,
-      "rank": 89,
+      "rank": 94,
       "runDate": "2026-05-13",
       "title": "Probiotic Bed Linens — Microbiome-Friendly Textile Treatment",
       "vertical": "Spa & Wellness",
@@ -2558,7 +2712,7 @@
     },
     {
       "id": 95,
-      "rank": 90,
+      "rank": 95,
       "runDate": "2026-05-13",
       "title": "Sichuan Pepper Wellness Tinctures — Numbing Botanical Remedies",
       "vertical": "Retail",
@@ -2575,7 +2729,7 @@
     },
     {
       "id": 86,
-      "rank": 91,
+      "rank": 96,
       "runDate": "2026-05-13",
       "title": "Circadian Lighting Retrofit Systems — Sleep Optimization Suite",
       "vertical": "Hotel Ops",
@@ -2592,7 +2746,7 @@
     },
     {
       "id": 87,
-      "rank": 92,
+      "rank": 97,
       "runDate": "2026-05-13",
       "title": "Live-Culture Fermentation Bars — Interactive Wellness F&B",
       "vertical": "F&B",
@@ -2609,7 +2763,7 @@
     },
     {
       "id": 88,
-      "rank": 93,
+      "rank": 98,
       "runDate": "2026-05-13",
       "title": "Scent-Memory AI Diffusion Systems — Personalized Aromatherapy",
       "vertical": "Spa & Wellness",
@@ -2626,7 +2780,7 @@
     },
     {
       "id": 89,
-      "rank": 94,
+      "rank": 99,
       "runDate": "2026-05-13",
       "title": "Edible Flower & Microgreen Hydroponic Kiosks — Hyper-Local F&B",
       "vertical": "Sustainability",
@@ -2643,7 +2797,7 @@
     },
     {
       "id": 90,
-      "rank": 95,
+      "rank": 100,
       "runDate": "2026-05-13",
       "title": "Haptic Sound Therapy Loungers — Immersive Wellness Furniture",
       "vertical": "Entertainment/MICE",
@@ -2660,7 +2814,7 @@
     },
     {
       "id": 81,
-      "rank": 96,
+      "rank": 101,
       "runDate": "2026-05-13",
       "title": "Qigong Energy Recovery Pods — In-Room Wellness Tech",
       "vertical": "Hotel Ops",
@@ -2677,7 +2831,7 @@
     },
     {
       "id": 82,
-      "rank": 97,
+      "rank": 102,
       "runDate": "2026-05-13",
       "title": "Live Fermentation Theatre Stations — Experiential F&B",
       "vertical": "F&B",
@@ -2694,7 +2848,7 @@
     },
     {
       "id": 83,
-      "rank": 98,
+      "rank": 103,
       "runDate": "2026-05-13",
       "title": "Longevity Genomics Gifting Kits — Retail Luxury",
       "vertical": "Retail",
@@ -2711,7 +2865,7 @@
     },
     {
       "id": 84,
-      "rank": 99,
+      "rank": 104,
       "runDate": "2026-05-13",
       "title": "Sound Healing Frequency Dining — Entertainment/MICE",
       "vertical": "Entertainment/MICE",
@@ -2728,7 +2882,7 @@
     },
     {
       "id": 85,
-      "rank": 100,
+      "rank": 105,
       "runDate": "2026-05-13",
       "title": "Mycelium Luxury Goods Programme — Sustainability",
       "vertical": "Sustainability",
@@ -2745,7 +2899,7 @@
     },
     {
       "id": 76,
-      "rank": 101,
+      "rank": 106,
       "runDate": "2026-05-13",
       "title": "Guzheng & Sound Healing Spa Instruments — Therapeutic Entertainment",
       "vertical": "Spa & Wellness",
@@ -2762,7 +2916,7 @@
     },
     {
       "id": 77,
-      "rank": 102,
+      "rank": 107,
       "runDate": "2026-05-13",
       "title": "Fermented Tea Probiotic Skincare — Pu'er Cosmeceuticals",
       "vertical": "Retail",
@@ -2779,7 +2933,7 @@
     },
     {
       "id": 78,
-      "rank": 103,
+      "rank": 108,
       "runDate": "2026-05-13",
       "title": "Modular Bamboo Air Purification Walls — Living Biofiltration",
       "vertical": "Sustainability",
@@ -2796,7 +2950,7 @@
     },
     {
       "id": 79,
-      "rank": 104,
+      "rank": 109,
       "runDate": "2026-05-13",
       "title": "Longjing Tea Nitrogen Coffee Systems — Zero-Compromise Caffeine",
       "vertical": "F&B",
@@ -2813,7 +2967,7 @@
     },
     {
       "id": 80,
-      "rank": 105,
+      "rank": 110,
       "runDate": "2026-05-13",
       "title": "Jingdezhen Porcelain Sleep Ritual Tools — Ceramic Wellness Objects",
       "vertical": "Hotel Ops",
@@ -2830,7 +2984,7 @@
     },
     {
       "id": 71,
-      "rank": 106,
+      "rank": 111,
       "runDate": "2026-05-13",
       "title": "Smart Sleep Pods & Circadian Lighting Systems — In-Room Biohacking",
       "vertical": "Hotel Ops",
@@ -2847,7 +3001,7 @@
     },
     {
       "id": 72,
-      "rank": 107,
+      "rank": 112,
       "runDate": "2026-05-13",
       "title": "Gongfu Tea Ceremony Automation Bars — High-Touch F&B Experience",
       "vertical": "F&B",
@@ -2864,7 +3018,7 @@
     },
     {
       "id": 73,
-      "rank": 108,
+      "rank": 113,
       "runDate": "2026-05-13",
       "title": "AI-Powered Guest Wellness Profiling Kiosks — Personalized Experience Gateway",
       "vertical": "Spa & Wellness",
@@ -2881,7 +3035,7 @@
     },
     {
       "id": 74,
-      "rank": 109,
+      "rank": 114,
       "runDate": "2026-05-13",
       "title": "Artisan Fermented Condiment Collections — Luxury Umami Pantry",
       "vertical": "Retail",
@@ -2898,7 +3052,7 @@
     },
     {
       "id": 75,
-      "rank": 110,
+      "rank": 115,
       "runDate": "2026-05-13",
       "title": "Holographic Projection Stage Systems — Immersive Cultural MICE Entertainment",
       "vertical": "Entertainment/MICE",
@@ -2915,7 +3069,7 @@
     },
     {
       "id": 66,
-      "rank": 111,
+      "rank": 116,
       "runDate": "2026-05-11",
       "title": "Cognitive Wellness Nootropic Tea Ceremony — MICE & VIP Gaming Lounge Service",
       "vertical": "F&B",
@@ -2932,7 +3086,7 @@
     },
     {
       "id": 67,
-      "rank": 112,
+      "rank": 117,
       "runDate": "2026-05-11",
       "title": "Circadian Lighting Control System — Premium Suite Sleep Optimization",
       "vertical": "Hotel Ops",
@@ -2948,7 +3102,7 @@
     },
     {
       "id": 68,
-      "rank": 113,
+      "rank": 118,
       "runDate": "2026-05-11",
       "title": "Cordyceps Militaris Fresh Extract Bar — Live Wellness Theater",
       "vertical": "Spa & Wellness",
@@ -2964,7 +3118,7 @@
     },
     {
       "id": 69,
-      "rank": 114,
+      "rank": 119,
       "runDate": "2026-05-11",
       "title": "Jingdezhen Porcelain Wellness Ritual Ware — Branded Spa Retail",
       "vertical": "Retail",
@@ -2980,7 +3134,7 @@
     },
     {
       "id": 70,
-      "rank": 115,
+      "rank": 120,
       "runDate": "2026-05-11",
       "title": "Fermented Rice Water Hair & Bath Amenity — Heritage Beauty Line",
       "vertical": "Hotel Ops",
@@ -2997,7 +3151,7 @@
     },
     {
       "id": 61,
-      "rank": 116,
+      "rank": 121,
       "runDate": "2026-05-11",
       "title": "Circadian Sleep Optimization Systems — In-Room Wellness Tech",
       "vertical": "Hotel Ops",
@@ -3014,7 +3168,7 @@
     },
     {
       "id": 62,
-      "rank": 117,
+      "rank": 122,
       "runDate": "2026-05-11",
       "title": "Longevity Nutrition Pods — Personalized F&B Kiosks",
       "vertical": "F&B",
@@ -3031,7 +3185,7 @@
     },
     {
       "id": 63,
-      "rank": 118,
+      "rank": 123,
       "runDate": "2026-05-11",
       "title": "Nitrogen Ice Cream Theatre Carts — Live F&B Entertainment",
       "vertical": "F&B",
@@ -3048,7 +3202,7 @@
     },
     {
       "id": 64,
-      "rank": 119,
+      "rank": 124,
       "runDate": "2026-05-11",
       "title": "Mycelium Leather Luxury Goods — Sustainable Retail Collab",
       "vertical": "Retail",
@@ -3065,7 +3219,7 @@
     },
     {
       "id": 65,
-      "rank": 120,
+      "rank": 125,
       "runDate": "2026-05-11",
       "title": "Sound Healing Frequency Chambers — Immersive Spa Rooms",
       "vertical": "Spa & Wellness",
@@ -3082,7 +3236,7 @@
     },
     {
       "id": 56,
-      "rank": 121,
+      "rank": 126,
       "runDate": "2026-05-11",
       "title": "Ningxia Goji Berry Sleep Ritual — F&B Nightcap Programme",
       "vertical": "F&B",
@@ -3099,7 +3253,7 @@
     },
     {
       "id": 57,
-      "rank": 122,
+      "rank": 127,
       "runDate": "2026-05-11",
       "title": "Guizhou Miao Silver Air Purification Ornaments — Hotel Ops Air Quality",
       "vertical": "Hotel Ops",
@@ -3116,7 +3270,7 @@
     },
     {
       "id": 58,
-      "rank": 123,
+      "rank": 128,
       "runDate": "2026-05-11",
       "title": "Yunnan Acoustic Singing Bowl Meditation Pods — Entertainment/MICE",
       "vertical": "Entertainment/MICE",
@@ -3133,7 +3287,7 @@
     },
     {
       "id": 59,
-      "rank": 124,
+      "rank": 129,
       "runDate": "2026-05-11",
       "title": "Jingdezhen Ceramic Aromatherapy Diffuser Suites — Spa & Wellness Retail",
       "vertical": "Retail",
@@ -3150,7 +3304,7 @@
     },
     {
       "id": 60,
-      "rank": 125,
+      "rank": 130,
       "runDate": "2026-05-11",
       "title": "Inner Mongolia Cashmere Weighted Meditation Blankets — Spa & Wellness",
       "vertical": "Spa & Wellness",
@@ -3167,7 +3321,7 @@
     },
     {
       "id": 51,
-      "rank": 126,
+      "rank": 131,
       "runDate": "2026-05-11",
       "title": "Electromagnetic Sleep Optimization Panels — In-Room Wellness Infrastructure",
       "vertical": "Hotel Ops",
@@ -3184,7 +3338,7 @@
     },
     {
       "id": 52,
-      "rank": 127,
+      "rank": 132,
       "runDate": "2026-05-11",
       "title": "Fermented Fungal Protein Premium Snacks — Luxury Minibar & Casino Floor",
       "vertical": "F&B",
@@ -3201,7 +3355,7 @@
     },
     {
       "id": 53,
-      "rank": 128,
+      "rank": 133,
       "runDate": "2026-05-11",
       "title": "Negative Ion Ceramic Floor Tiles — Spa & Pool Deck Retrofit",
       "vertical": "Spa & Wellness",
@@ -3218,7 +3372,7 @@
     },
     {
       "id": 54,
-      "rank": 129,
+      "rank": 134,
       "runDate": "2026-05-11",
       "title": "Edible Flower Hydroponic Grow Systems — Live In-Restaurant Micro-Farms",
       "vertical": "F&B",
@@ -3235,7 +3389,7 @@
     },
     {
       "id": 55,
-      "rank": 130,
+      "rank": 135,
       "runDate": "2026-05-11",
       "title": "Graphene-Enhanced Spa Linens — Performance Wellness Textiles",
       "vertical": "Spa & Wellness",
@@ -3252,7 +3406,7 @@
     },
     {
       "id": 46,
-      "rank": 131,
+      "rank": 136,
       "runDate": "2026-05-11",
       "title": "Sleep Recovery Pods & Circadian Wellness Tech — Gaming Fatigue Solution",
       "vertical": "Spa & Wellness",
@@ -3269,7 +3423,7 @@
     },
     {
       "id": 47,
-      "rank": 132,
+      "rank": 137,
       "runDate": "2026-05-11",
       "title": "Yixing Clay Tea Ceremony Theatre — Experiential F&B",
       "vertical": "F&B",
@@ -3286,7 +3440,7 @@
     },
     {
       "id": 48,
-      "rank": 133,
+      "rank": 138,
       "runDate": "2026-05-11",
       "title": "Intelligent Air Quality Micro-Climate Systems — Guangdong Smog Solution",
       "vertical": "Hotel Ops",
@@ -3303,7 +3457,7 @@
     },
     {
       "id": 49,
-      "rank": 134,
+      "rank": 139,
       "runDate": "2026-05-11",
       "title": "Premium CBD & Hemp Wellness Line — Post-Gaming Recovery",
       "vertical": "Spa & Wellness",
@@ -3320,7 +3474,7 @@
     },
     {
       "id": 50,
-      "rank": 135,
+      "rank": 140,
       "runDate": "2026-05-11",
       "title": "Interactive Digital Art & Projection Mapping — MICE Differentiation",
       "vertical": "Entertainment/MICE",
@@ -3337,7 +3491,7 @@
     },
     {
       "id": 41,
-      "rank": 136,
+      "rank": 141,
       "runDate": "2026-05-11",
       "title": "Yunnan Premium Pu-erh Coffee Fusion — Luxury In-Room Beverage",
       "vertical": "F&B",
@@ -3354,7 +3508,7 @@
     },
     {
       "id": 42,
-      "rank": 137,
+      "rank": 142,
       "runDate": "2026-05-11",
       "title": "Graphene-Enhanced Cooling Bedding — Climate-Smart Sleep Tech",
       "vertical": "Hotel Ops",
@@ -3371,7 +3525,7 @@
     },
     {
       "id": 43,
-      "rank": 138,
+      "rank": 143,
       "runDate": "2026-05-11",
       "title": "Guizhou Miao Medicinal Bath Sachets — Heritage Wellness Ritual",
       "vertical": "Spa & Wellness",
@@ -3388,7 +3542,7 @@
     },
     {
       "id": 44,
-      "rank": 139,
+      "rank": 144,
       "runDate": "2026-05-11",
       "title": "Bamboo Fiber RFID Laundry System — Circular Textile Ops",
       "vertical": "Sustainability",
@@ -3405,7 +3559,7 @@
     },
     {
       "id": 45,
-      "rank": 140,
+      "rank": 145,
       "runDate": "2026-05-11",
       "title": "Xinjiang Altai Pine Nut Oil — Luxury Culinary & Wellness SKU",
       "vertical": "Retail",
@@ -3422,7 +3576,7 @@
     },
     {
       "id": 36,
-      "rank": 141,
+      "rank": 146,
       "runDate": "2026-05-08",
       "title": "Longevity Peptide Collagen Shots — Premium In-Room Wellness",
       "vertical": "Spa & Wellness",
@@ -3439,7 +3593,7 @@
     },
     {
       "id": 37,
-      "rank": 142,
+      "rank": 147,
       "runDate": "2026-05-08",
       "title": "Smart Fragrance Diffusion Systems — AI-Powered Scent Marketing",
       "vertical": "Hotel Ops",
@@ -3456,7 +3610,7 @@
     },
     {
       "id": 38,
-      "rank": 143,
+      "rank": 148,
       "runDate": "2026-05-08",
       "title": "Upcycled Food Waste Luxury Condiments — Zero-Waste F&B",
       "vertical": "F&B",
@@ -3473,7 +3627,7 @@
     },
     {
       "id": 39,
-      "rank": 144,
+      "rank": 149,
       "runDate": "2026-05-08",
       "title": "Generative AI Art Prints — Personalized Guest Mementos",
       "vertical": "Retail",
@@ -3490,7 +3644,7 @@
     },
     {
       "id": 40,
-      "rank": 145,
+      "rank": 150,
       "runDate": "2026-05-08",
       "title": "Modular Living Wall Systems — Biophilic MICE Spaces",
       "vertical": "Entertainment/MICE",
@@ -3507,7 +3661,7 @@
     },
     {
       "id": 31,
-      "rank": 146,
+      "rank": 151,
       "runDate": "2026-05-08",
       "title": "Smart Sleep Optimization Systems — AI-Powered Room Environment",
       "vertical": "Hotel Ops",
@@ -3524,7 +3678,7 @@
     },
     {
       "id": 32,
-      "rank": 147,
+      "rank": 152,
       "runDate": "2026-05-08",
       "title": "Yunnan Specialty Coffee F&B Programme — Single-Origin Luxury Line",
       "vertical": "F&B",
@@ -3541,7 +3695,7 @@
     },
     {
       "id": 33,
-      "rank": 148,
+      "rank": 153,
       "runDate": "2026-05-08",
       "title": "Tibetan Sound Healing Instruments — Spa Ritual Integration",
       "vertical": "Spa & Wellness",
@@ -3558,7 +3712,7 @@
     },
     {
       "id": 34,
-      "rank": 149,
+      "rank": 154,
       "runDate": "2026-05-08",
       "title": "Fermented Tea Mocktail Base Programme — Pu'er/Liu Bao Mixology",
       "vertical": "F&B",
@@ -3575,7 +3729,7 @@
     },
     {
       "id": 35,
-      "rank": 150,
+      "rank": 155,
       "runDate": "2026-05-08",
       "title": "AI-Generated Personalized Guest Art Prints — In-Room Retail",
       "vertical": "Retail",
@@ -3592,7 +3746,7 @@
     },
     {
       "id": 26,
-      "rank": 151,
+      "rank": 156,
       "runDate": "2026-05-08",
       "title": "AI Sommelier Pairing Tablets — Interactive F&B Tech",
       "vertical": "F&B",
@@ -3609,7 +3763,7 @@
     },
     {
       "id": 27,
-      "rank": 152,
+      "rank": 157,
       "runDate": "2026-05-08",
       "title": "Medicinal Mushroom Coffee Bar Systems — Functional F&B",
       "vertical": "F&B",
@@ -3626,7 +3780,7 @@
     },
     {
       "id": 28,
-      "rank": 153,
+      "rank": 158,
       "runDate": "2026-05-08",
       "title": "Quantum Dot Circadian Lighting Retrofit — Sleep Wellness Tech",
       "vertical": "Hotel Ops",
@@ -3643,7 +3797,7 @@
     },
     {
       "id": 29,
-      "rank": 154,
+      "rank": 159,
       "runDate": "2026-05-08",
       "title": "Live Probiotic Kombucha Tap Systems — Zero-Waste F&B",
       "vertical": "Sustainability",
@@ -3660,7 +3814,7 @@
     },
     {
       "id": 30,
-      "rank": 155,
+      "rank": 160,
       "runDate": "2026-05-08",
       "title": "Haptic Meditation Wearables — Spa Retail Upsell",
       "vertical": "Spa & Wellness",
@@ -3677,7 +3831,7 @@
     },
     {
       "id": 21,
-      "rank": 156,
+      "rank": 161,
       "runDate": "2026-05-08",
       "title": "AI Sleep Optimization Systems — In-Room Circadian Tech",
       "vertical": "Hotel Ops",
@@ -3694,7 +3848,7 @@
     },
     {
       "id": 22,
-      "rank": 157,
+      "rank": 162,
       "runDate": "2026-05-08",
       "title": "Fermented Plant Protein Beverages — Premium Wellness RTD",
       "vertical": "F&B",
@@ -3711,7 +3865,7 @@
     },
     {
       "id": 23,
-      "rank": 158,
+      "rank": 163,
       "runDate": "2026-05-08",
       "title": "Holographic Entertainment Kiosks — Lobby & MICE Interactive",
       "vertical": "Entertainment/MICE",
@@ -3728,7 +3882,7 @@
     },
     {
       "id": 24,
-      "rank": 159,
+      "rank": 164,
       "runDate": "2026-05-08",
       "title": "Upcycled Oyster Shell Luxury Goods — Sustainable Retail Collections",
       "vertical": "Retail",
@@ -3745,7 +3899,7 @@
     },
     {
       "id": 25,
-      "rank": 160,
+      "rank": 165,
       "runDate": "2026-05-08",
       "title": "Personalized Scent DNA Systems — VIP Suite Aromatherapy",
       "vertical": "Spa & Wellness",
@@ -3762,7 +3916,7 @@
     },
     {
       "id": 16,
-      "rank": 161,
+      "rank": 166,
       "runDate": "2026-05-08",
       "title": "AI Sleep Optimization Systems — In-Room Circadian Tech",
       "vertical": "Hotel Ops",
@@ -3779,7 +3933,7 @@
     },
     {
       "id": 17,
-      "rank": 162,
+      "rank": 167,
       "runDate": "2026-05-08",
       "title": "Fermented Tea Cocktail Bases — Dark Tea Mixology Programme",
       "vertical": "F&B",
@@ -3796,7 +3950,7 @@
     },
     {
       "id": 18,
-      "rank": 163,
+      "rank": 168,
       "runDate": "2026-05-08",
       "title": "Meridian Massage Wearables — TCM-Guided Recovery Tech",
       "vertical": "Spa & Wellness",
@@ -3813,7 +3967,7 @@
     },
     {
       "id": 19,
-      "rank": 164,
+      "rank": 169,
       "runDate": "2026-05-08",
       "title": "Intangible Heritage Fragrance Library — Craft Incense & Scent Branding",
       "vertical": "Retail",
@@ -3830,7 +3984,7 @@
     },
     {
       "id": 20,
-      "rank": 165,
+      "rank": 170,
       "runDate": "2026-05-08",
       "title": "Functional Fungi Snack Bars — Cordyceps & Reishi F&B Integration",
       "vertical": "F&B",
@@ -3847,7 +4001,7 @@
     },
     {
       "id": 11,
-      "rank": 166,
+      "rank": 171,
       "runDate": "2026-05-08",
       "title": "Circadian Smart Lighting Systems — Guest Room Sleep Optimization",
       "vertical": "Hotel Ops",
@@ -3864,7 +4018,7 @@
     },
     {
       "id": 12,
-      "rank": 167,
+      "rank": 172,
       "runDate": "2026-05-08",
       "title": "Immersive Tea Ceremony Pods — Private F&B Experience Modules",
       "vertical": "F&B",
@@ -3881,7 +4035,7 @@
     },
     {
       "id": 13,
-      "rank": 168,
+      "rank": 173,
       "runDate": "2026-05-08",
       "title": "Plasma Air Purification Tiles — Invisible Wellness Infrastructure",
       "vertical": "Sustainability",
@@ -3898,7 +4052,7 @@
     },
     {
       "id": 14,
-      "rank": 169,
+      "rank": 174,
       "runDate": "2026-05-08",
       "title": "Longevity Collagen Dessert Bar — Functional F&B Retail Hybrid",
       "vertical": "Retail",
@@ -3915,7 +4069,7 @@
     },
     {
       "id": 15,
-      "rank": 170,
+      "rank": 175,
       "runDate": "2026-05-08",
       "title": "Gamified Wellness Mirrors — In-Room Fitness Entertainment",
       "vertical": "Entertainment/MICE",
@@ -3932,7 +4086,7 @@
     },
     {
       "id": 1,
-      "rank": 171,
+      "rank": 176,
       "runDate": "2026-05-08",
       "title": "TCM-Infused Functional Herbal Teas — Luxury F&B Minibar & In-Room Experience",
       "vertical": "F&B",
@@ -3949,7 +4103,7 @@
     },
     {
       "id": 2,
-      "rank": 172,
+      "rank": 177,
       "runDate": "2026-05-08",
       "title": "Baijiu-Inspired Zero-Alcohol Spirits Programme — VIP Dining & Gift",
       "vertical": "F&B",
@@ -3966,7 +4120,7 @@
     },
     {
       "id": 3,
-      "rank": 173,
+      "rank": 178,
       "runDate": "2026-05-08",
       "title": "Smart Minibar IoT Inventory System — Hotel Ops Cost Reduction",
       "vertical": "Hotel Ops",
@@ -3983,7 +4137,7 @@
     },
     {
       "id": 4,
-      "rank": 174,
+      "rank": 179,
       "runDate": "2026-05-08",
       "title": "Forest Bathing Spa Ritual Kit (Shinrin-yoku) — New Treatment Menu Item",
       "vertical": "Spa & Wellness",
@@ -4000,7 +4154,7 @@
     },
     {
       "id": 5,
-      "rank": 175,
+      "rank": 180,
       "runDate": "2026-05-08",
       "title": "Heritage Silk & Lacquerware Luxury Gift Sets — Resort Retail & Casino Gifting",
       "vertical": "Retail",
@@ -4017,7 +4171,7 @@
     },
     {
       "id": 6,
-      "rank": 176,
+      "rank": 181,
       "runDate": "2026-05-07",
       "title": "Copper-Ion & Silver-Ion Antimicrobial Linen Programme — Eco Hygiene Upgrade",
       "vertical": "Hotel Ops",
@@ -4034,7 +4188,7 @@
     },
     {
       "id": 7,
-      "rank": 177,
+      "rank": 182,
       "runDate": "2026-05-07",
       "title": "Luxury Adaptogen Wellness Drinks — Zero-Alcohol VIP Lounge & Spa Menu",
       "vertical": "Spa & Wellness",
@@ -4051,7 +4205,7 @@
     },
     {
       "id": 8,
-      "rank": 178,
+      "rank": 183,
       "runDate": "2026-05-07",
       "title": "Microbiome & Exosome Spa Treatment Consumables — Next-Gen Facial Programme",
       "vertical": "Spa & Wellness",
@@ -4068,7 +4222,7 @@
     },
     {
       "id": 9,
-      "rank": 179,
+      "rank": 184,
       "runDate": "2026-05-07",
       "title": "Sustainable Biodegradable Amenity Sets — ESG Compliance for Macau IRs",
       "vertical": "Hotel Ops",
@@ -4085,7 +4239,7 @@
     },
     {
       "id": 10,
-      "rank": 180,
+      "rank": 185,
       "runDate": "2026-05-07",
       "title": "Carbon-Credit Linked Amenity Programme — ESG Narrative Layer",
       "vertical": "Hotel Ops",
